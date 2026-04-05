@@ -1,0 +1,17 @@
+*.pyc
+__pycache__/
+*.pyo
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+*.egg
+*.sqlite3
+venv/
+.venv/
+env/
+*.prof
+.DS_Store
+*.swp
+*~
